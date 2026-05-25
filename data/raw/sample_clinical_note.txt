@@ -1,0 +1,12 @@
+Patient Clinical Summary
+
+Patient reports chest pain and mild shortness of breath for the past two days.
+
+Clinical History:
+History of hypertension and type 2 diabetes.
+
+Assessment:
+Possible cardiac-related symptoms. Recommend ECG evaluation and blood pressure monitoring.
+
+Treatment Plan:
+Continue hypertension medication, monitor glucose levels, and schedule cardiology consultation.
